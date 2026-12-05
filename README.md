@@ -1,4 +1,5 @@
 # sarvatra.ai
+
 <div align="center">
 
 <img src="./img/sarvatra-logo.png" alt="Sarvatra AI" width="120" />
